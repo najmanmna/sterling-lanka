@@ -15,11 +15,30 @@ const mk = (name: string, spec?: string): Item => ({
 
 export const categories: Category[] = [
   {
+    id: "coconut",
+    title: "Coconut Products",
+    note: "Our leading export line: king coconut, copra, coconut oil and other coconut-based products.",
+    items: ["King Coconut", "Copra", "Ekel", "Coconut Charcoal", "Coco Peat", "Coconut Shells", "Coconut Oil"].map((n) => mk(n)),
+  },
+  {
+    id: "fruits",
+    title: "Fresh Fruits",
+    note: "Tropical fruits, subject to seasonality and market requirements.",
+    items: ["Pineapple", "Papaya", "Mango", "Plantain", "Guava", "Watermelon", "Dragonfruit", "Passionfruit", "Avocado", "Soursop", "Woodapple", "Mangosteen", "Rambutan"].map((n) => mk(n)),
+  },
+  {
+    id: "vegetables",
+    title: "Vegetables",
+    note: "Fresh vegetables and root crops, subject to seasonality.",
+    items: ["Cabbage", "Carrot", "Beetroot", "Bell Pepper", "Cauliflower", "Capsicum", "Cucumber", "Potato", "Radish", "Ash Plantain", "Pumpkin", "Butternut Squash", "Pennywort", "Green Beans", "Ladies Fingers", "Leeks", "Oyster Mushrooms", "Sweet Potato", "Moringa", "Cassava", "Breadfruit", "Snake Gourd", "Bitter Gourd"].map((n) => mk(n)),
+  },
+  {
     id: "spices",
     title: "Spices",
     note: "Whole and ground Sri Lankan spices, supplied to buyer specification.",
     items: [
       mk("Cinnamon", "Quills, quillings, powder, oil"),
+      mk("Vanilla", "Beans, powder, extract"),
       mk("Black Pepper", "Whole & powdered"),
       mk("Cloves", "Whole & powdered"),
       mk("Mace", "Whole & powdered"),
@@ -27,24 +46,11 @@ export const categories: Category[] = [
       mk("Garcinia", "Whole & powdered"),
       mk("Dried Chilli", "Whole"),
       mk("Nutmeg", "Whole & powdered"),
-      mk("Vanilla", "Beans, powder, extract"),
       mk("Turmeric Powder", "Powdered"),
       mk("Ginger Powder", "Powdered"),
       mk("Curry Powder", "Powdered"),
       mk("Chilli Powder", "Powdered"),
     ],
-  },
-  {
-    id: "fruits",
-    title: "Fresh Fruits",
-    note: "Tropical fruits, subject to seasonality and market requirements.",
-    items: ["King Coconut", "Mango", "Plantain", "Pineapple", "Papaya", "Guava", "Watermelon", "Dragonfruit", "Passionfruit", "Avocado", "Soursop", "Woodapple", "Mangosteen", "Rambutan"].map((n) => mk(n)),
-  },
-  {
-    id: "vegetables",
-    title: "Vegetables",
-    note: "Fresh vegetables and root crops, subject to seasonality.",
-    items: ["Cabbage", "Carrot", "Beetroot", "Bell Pepper", "Cauliflower", "Capsicum", "Cucumber", "Potato", "Radish", "Ash Plantain", "Pumpkin", "Butternut Squash", "Pennywort", "Green Beans", "Ladies Fingers", "Leeks", "Oyster Mushrooms", "Sweet Potato", "Moringa", "Cassava", "Breadfruit", "Snake Gourd", "Bitter Gourd"].map((n) => mk(n)),
   },
   {
     id: "herbs",

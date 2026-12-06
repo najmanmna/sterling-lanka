@@ -39,8 +39,8 @@ function Trade() {
       </section>
 
       {[
-        { k: "A", t: "Export from Sri Lanka", d: "We connect Sri Lankan growers, producers and suppliers with importers, wholesalers and distributors overseas, with clear specifications agreed before anything ships.", list: ["Ceylon spices · whole, ground, oils & extracts", "Tropical fruits incl. king coconut, mango, mangosteen", "Vegetables, root crops and fresh herbs", "Coconut products & other agricultural goods"], im: "fruits" },
-        { k: "B", t: "Import into Sri Lanka", d: "We source food commodities and consumer goods from international suppliers for distributors and businesses in Sri Lanka.", list: ["Kinnow mandarins from Pakistan", "Food commodities", "Consumer goods", "Supplier sourcing to brief", "Coordination of shipment & documents"], im: "mandarin" },
+        { k: "A", t: "Export from Sri Lanka", d: "We connect Sri Lankan growers, producers and suppliers with importers, wholesalers and distributors overseas, with clear specifications agreed before anything ships.", list: ["Coconut products & other agricultural goods", "Tropical fruits incl. king coconut, mango, mangosteen", "Vegetables, root crops and fresh herbs", "Vanilla & Ceylon spices · whole, ground, oils & extracts"], im: "king-coconut" },
+        { k: "B", t: "Import into Sri Lanka", d: "We source food commodities and consumer goods from international suppliers for distributors and businesses in Sri Lanka.", list: ["Food commodities", "Consumer goods", "Supplier sourcing to brief", "Coordination of shipment & documents"], im: "ship" },
         { k: "C", t: "Sourcing on request", d: "Need something not on our list? We welcome enquiries where there is a clear market requirement and a suitable sourcing opportunity.", list: ["Matched growers & exporters", "Sample & specification check", "Pricing and MOQ confirmed", "Long-term supply relationships"], im: "vegetables" },
       ].map((s, i) => (
         <section key={s.k} className={i % 2 ? "bg-secondary" : ""}>

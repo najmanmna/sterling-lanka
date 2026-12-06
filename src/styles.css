@@ -86,7 +86,7 @@
   --card-foreground: oklch(0.2 0.012 150);
   --popover: oklch(0.985 0.008 85);
   --popover-foreground: oklch(0.2 0.012 150);
-  --primary: oklch(0.52 0.13 155);
+  --primary: oklch(0.579 0.133 158.3); /* logo green #06915B */
   --primary-foreground: oklch(0.98 0.01 85);
   --secondary: oklch(0.92 0.025 85);
   --secondary-foreground: oklch(0.2 0.012 150);

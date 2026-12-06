@@ -11,6 +11,7 @@ const nav = [
   { to: "/products", label: "Products" },
   { to: "/trade", label: "Import & Export" },
   { to: "/about", label: "About" },
+  { to: "/contact", label: "Contact" },
 ] as const;
 
 export function SiteHeader() {
@@ -23,9 +24,9 @@ export function SiteHeader() {
           <a className="link-u" href={`https://wa.me/${contact.whatsapp}`}>WhatsApp {contact.phone}</a>
         </div>
       </div>
-      <div className="mx-auto grid max-w-[1400px] grid-cols-[auto_1fr_auto] items-center gap-6 px-6 py-4">
+      <div className="mx-auto grid max-w-[1400px] grid-cols-[auto_1fr_auto] items-center gap-6 px-6 py-2.5 md:py-3">
         <Link to="/" aria-label="Sterling Lanka Impex home" className="shrink-0">
-          <img src={logo} alt="Sterling Lanka Impex" className="h-9 w-auto md:h-10" />
+          <img src={logo} alt="Sterling Lanka Impex" className="h-7 w-auto md:h-8" />
         </Link>
         <nav className="hidden justify-end gap-8 lg:flex">
           {nav.map((i) => (
@@ -47,7 +48,7 @@ export function SiteHeader() {
       </div>
       {open && (
         <nav className="animate-in slide-in-from-top-4 fade-in border-t border-border bg-background px-6 pb-8 pt-4 duration-300 lg:hidden">
-          {[...nav, { to: "/contact", label: "Request a quote" } as const].map((i, idx) => (
+          {nav.map((i, idx) => (
             <Link
               key={i.to}
               to={i.to}
@@ -58,6 +59,15 @@ export function SiteHeader() {
               {i.label}
             </Link>
           ))}
+          <Link
+            to="/contact"
+            onClick={() => setOpen(false)}
+            style={{ animationDelay: `${nav.length * 40}ms`, animationFillMode: "backwards" }}
+            className="animate-in fade-in slide-in-from-top-2 group mt-6 flex items-center justify-center gap-2 bg-primary px-6 py-4 font-semibold text-primary-foreground duration-300 hover:bg-forest"
+          >
+            Request a quote
+            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+          </Link>
         </nav>
       )}
     </header>
@@ -76,10 +86,16 @@ export function SiteFooter() {
           Bridging markets, <span className="text-accent">moving</span> commodities.
         </p>
         <p className="label mt-4 text-accent">Trusted Quality · Honest Trade</p>
-        <div className="mt-16 grid gap-10 border-t border-ink-foreground/20 pt-10 md:grid-cols-[1.4fr_1fr_1fr]">
+        <div className="mt-16 grid gap-10 border-t border-ink-foreground/20 pt-10 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div className="flex gap-4">
             <img src={mark} alt="" className="h-12 w-auto invert" />
             <address className="not-italic text-sm leading-relaxed text-ink-foreground/75">{contact.address}</address>
+          </div>
+          <div className="space-y-2 text-sm">
+            <p className="label text-ink-foreground/50">Explore</p>
+            {nav.slice(1).map((i) => (
+              <Link key={i.to} to={i.to} className="link-u block w-fit">{i.label}</Link>
+            ))}
           </div>
           <div className="space-y-2 text-sm">
             <p className="label text-ink-foreground/50">Talk to us</p>
