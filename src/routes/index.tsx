@@ -132,8 +132,24 @@ function TwoWays() {
           </div>
           <p className="mt-6 max-w-md text-muted-foreground">Premium Sri Lankan produce to buyers abroad, supplied to specification and packed for your market.</p>
           <ul className="mt-8 divide-y divide-border border-y border-border">
-            {["Coconut products", "Fresh tropical fruits", "Vegetables & root crops", "Vanilla", "Ceylon spices, whole & ground", "Fresh herbs & aromatics"].map((t) => (
-              <li key={t} className="py-3 text-lg">{t}</li>
+            {([
+              ["Coconut products", "coconut"],
+              ["Fresh tropical fruits", "fruits"],
+              ["Vegetables & root crops", "vegetables"],
+              ["Vanilla"],
+              ["Ceylon spices, whole & ground"],
+              ["Fresh herbs & aromatics"],
+            ] as [string, string?][]).map(([t, hash]) => (
+              <li key={t} className="text-lg">
+                {hash ? (
+                  <Link to="/products" hash={hash} className="group flex items-center justify-between py-3 transition-colors hover:text-primary">
+                    {t}
+                    <ArrowRight className="h-4 w-4 text-primary transition-transform group-hover:translate-x-1" />
+                  </Link>
+                ) : (
+                  <span className="block py-3">{t}</span>
+                )}
+              </li>
             ))}
           </ul>
         </article>

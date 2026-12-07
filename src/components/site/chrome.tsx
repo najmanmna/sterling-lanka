@@ -106,7 +106,7 @@ export function SiteFooter() {
             <p className="label text-ink-foreground/50">Follow</p>
             <a className="link-u block w-fit" href={contact.instagram} target="_blank" rel="noreferrer">Instagram</a>
             <a className="link-u block w-fit" href={contact.tiktok} target="_blank" rel="noreferrer">TikTok</a>
-            <span className="block text-ink-foreground/60">Facebook · Sterling Lanka Impex Private Limited</span>
+            <a className="link-u block w-fit" href="https://www.facebook.com/share/1KxCuyPttw/" target="_blank" rel="noreferrer">Facebook</a>
           </div>
         </div>
         <div className="mt-14 label text-ink-foreground/45">
