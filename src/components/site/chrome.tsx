@@ -109,8 +109,14 @@ export function SiteFooter() {
             <a className="link-u block w-fit" href="https://www.facebook.com/share/1KxCuyPttw/" target="_blank" rel="noreferrer">Facebook</a>
           </div>
         </div>
-        <div className="mt-14 label text-ink-foreground/45">
+        <div className="mt-14 flex flex-col gap-2 label text-ink-foreground/45 sm:flex-row sm:justify-between">
           <span>© {new Date().getFullYear()} Sterling Lanka Impex (Pvt) Ltd</span>
+          <span>
+            Site by{" "}
+            <a className="link-u text-ink-foreground/70 hover:text-ink-foreground" href="https://ahamedwebstudio.lk" target="_blank" rel="noreferrer">
+              Ahamed Web Studio
+            </a>
+          </span>
         </div>
       </div>
     </footer>

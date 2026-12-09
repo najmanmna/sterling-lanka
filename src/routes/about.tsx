@@ -10,7 +10,7 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About us | Sterling Lanka Impex (Pvt) Ltd" },
-      { name: "description", content: "Sterling Lanka Impex is a Sri Lankan international trading company incorporated in 2025 and based in Colombo." },
+      { name: "description", content: "Sterling Lanka Impex is a Sri Lankan international trading company based in Colombo." },
       { property: "og:title", content: "About Sterling Lanka Impex" },
       { property: "og:description", content: "A Colombo trading company connecting quality Sri Lankan producers with international markets." },
       { property: "og:type", content: "website" },
@@ -26,7 +26,7 @@ function About() {
       <section className="relative overflow-hidden mx-auto grid max-w-[1400px] gap-12 px-6 py-20 lg:grid-cols-12">
         <MarkOutline className="pointer-events-none absolute -right-16 -top-10 h-[120%] text-primary/10" />
         <div className="lg:col-span-8">
-          <p className="label text-muted-foreground">About · Incorporated 2025</p>
+          <p className="label text-muted-foreground">About</p>
           <h1 className="mt-6 text-5xl leading-[0.98] md:text-7xl">A Colombo trading house built on <span className="text-accent">clear specs</span> and long relationships.</h1>
         </div>
         <div className="space-y-5 text-lg leading-relaxed text-muted-foreground lg:col-span-6 lg:col-start-7">

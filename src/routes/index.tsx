@@ -80,15 +80,14 @@ function Hero() {
       </div>
       <Ribbons className="relative" />
       <div className="relative bg-ink">
-        <dl className="mx-auto grid max-w-[1400px] grid-cols-2 md:grid-cols-4">
+        <dl className="mx-auto grid max-w-[1400px] grid-cols-3">
           {[
             [String(totalItems), "Export commodities"],
-            ["2025", "Incorporated"],
             ["2-way", "Import & export"],
             ["13", "Spice lines"],
           ].map(([v, l], i) => (
-            <div key={l} className={`px-6 py-6 ${i ? "border-l border-ink-foreground/15" : ""}`}>
-              <dd className="font-display text-5xl text-ink-foreground">{v}</dd>
+            <div key={l} className={`px-4 py-6 md:px-6 ${i ? "border-l border-ink-foreground/15" : ""}`}>
+              <dd className="font-display text-3xl text-ink-foreground md:text-5xl">{v}</dd>
               <dt className="label mt-1 text-ink-foreground/55">{l}</dt>
             </div>
           ))}
@@ -250,10 +249,8 @@ function Process() {
   return (
     <section className="border-y border-border bg-secondary">
       <div className="mx-auto max-w-[1400px] px-6 py-16">
-        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-          <h2 className="max-w-2xl text-4xl md:text-6xl">How an enquiry becomes a shipment.</h2>
-          <p className="label flex items-center gap-2 text-muted-foreground"><MarkTick className="text-primary" />Process</p>
-        </div>
+        <p className="label flex items-center gap-2 text-muted-foreground"><MarkTick className="text-primary" />Process</p>
+        <h2 className="mt-6 max-w-2xl text-4xl md:text-6xl">How an enquiry becomes a shipment.</h2>
         <ol className="mt-10 grid grid-cols-2 gap-px bg-border md:mt-12 md:grid-cols-5">
           {steps.map(([t, d], i) => (
             <li key={t} className={`bg-secondary p-4 md:min-h-64 md:p-6 ${i === steps.length - 1 ? "col-span-2 md:col-span-1" : ""}`}>
