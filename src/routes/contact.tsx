@@ -13,7 +13,7 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Request a quote | Sterling Lanka Impex" },
-      { name: "description", content: "Send your product, quantity and destination port. Sterling Lanka Impex will reply with availability, pricing and shipment terms." },
+      { name: "description", content: "Send your product, quantity and port of loading. Sterling Lanka Impex will reply with availability, pricing and shipment terms." },
       { property: "og:title", content: "Request a quote · Sterling Lanka Impex" },
       { property: "og:description", content: "Enquire about Sri Lankan spices, fruits, vegetables and herbs, or import sourcing." },
       { property: "og:type", content: "website" },
@@ -52,7 +52,7 @@ function Contact() {
       }
       return;
     }
-    const text = [`${mode} enquiry · Sterling Lanka Impex`, `Name: ${g("name")}`, `Email: ${g("email")}`, `Company: ${g("company")}`, `Country: ${g("country")}`, `Product: ${g("product")}`, `Quantity: ${g("qty")}`, `Destination port: ${g("port")}`, `Notes: ${g("notes")}`].join("\n");
+    const text = [`${mode} enquiry · Sterling Lanka Impex`, `Name: ${g("name")}`, `Email: ${g("email")}`, `Company: ${g("company")}`, `Country: ${g("country")}`, `Product: ${g("product")}`, `Quantity: ${g("qty")}`, `Port of loading: ${g("port")}`, `Notes: ${g("notes")}`].join("\n");
     window.open(`https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(text)}`, "_blank");
   };
   return (
@@ -87,7 +87,7 @@ function Contact() {
             <datalist id="products">{categories.flatMap((c) => c.items).map((i) => <option key={i.slug} value={i.name} />)}</datalist>
           </label>
           <label className="label text-muted-foreground">Quantity<input name="qty" placeholder="e.g. 1 × 20ft container" className={field} /></label>
-          <label className="label text-muted-foreground">Destination port<input name="port" className={field} /></label>
+          <label className="label text-muted-foreground">Port of loading<input name="port" className={field} /></label>
           <label className="label text-muted-foreground sm:col-span-2">Grade, packaging, timing<textarea name="notes" rows={3} className={field} /></label>
           <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 opacity-0" />
         </div>

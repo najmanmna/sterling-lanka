@@ -21,7 +21,7 @@ export const Route = createFileRoute("/trade")({
   component: Trade,
 });
 
-const brief = ["Product", "Grade or specification", "Quantity", "Packaging requirements", "Destination port", "Preferred shipment timing"];
+const brief = ["Product", "Grade or specification", "Quantity", "Packaging requirements", "Port of loading", "Preferred shipment timing"];
 
 function Trade() {
   return (

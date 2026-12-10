@@ -37,7 +37,7 @@ export const sendEnquiry = createServerFn({ method: "POST" })
       ["Country", data.country],
       ["Product", data.product],
       ["Quantity", data.qty],
-      ["Destination port", data.port],
+      ["Port of loading", data.port],
       ["Grade, packaging, timing", data.notes],
     ];
     const filled = rows.filter(([, v]) => v);

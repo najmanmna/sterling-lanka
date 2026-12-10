@@ -28,7 +28,7 @@ const why = [
 ];
 
 const steps = [
-  ["Send the brief", "Product, grade, quantity, packaging, destination port and shipment timing."],
+  ["Send the brief", "Product, grade, quantity, packaging, port of loading and shipment timing."],
   ["We source", "Matched growers and suppliers across Sri Lanka, checked against your spec."],
   ["Quote & terms", "Availability, pricing, minimum order quantity and shipment terms confirmed."],
   ["Pack & document", "Packing to your requirement, with the trade paperwork arranged."],
